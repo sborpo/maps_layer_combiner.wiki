@@ -1,4 +1,4 @@
-# Maps layers combiner
+# General
 This application combines several google maps layers (kmz) files into one layer. 
 
 # How to run
